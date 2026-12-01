@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opol Community College | Campus Information System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Unblurred OCC Logo Background -->
+    <div class="bg-logo" aria-hidden="true">
+        <svg viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg">
+            <path d="M250 38 H350 V112 C350 158 322 186 300 198 C278 186 250 158 250 112 Z"
+                  fill="#ffffff" stroke="#0d2b52" stroke-width="6"/>
+            <path d="M258 46 H342 V110 C342 148 318 172 300 184"
+                  fill="none" stroke="#1b4d8f" stroke-width="2.5"/>
+
+            <circle cx="296" cy="96" r="24" fill="none" stroke="#0d2b52" stroke-width="3"/>
+            <line x1="272" y1="96" x2="320" y2="96" stroke="#0d2b52" stroke-width="2.2"/>
+            <line x1="296" y1="72" x2="296" y2="120" stroke="#0d2b52" stroke-width="2.2"/>
+            <ellipse cx="296" cy="96" rx="11" ry="24" fill="none" stroke="#0d2b52" stroke-width="2"/>
+
+            <path d="M298 73 L305 73 L307 79 A18 18 0 0 1 312 81 L318 78 L323 83 L320 89 A18 18 0 0 1 322 94 L328 96 L328 103 L322 105 A18 18 0 0 1 320 110 L323 116 L318 121 L312 118 A18 18 0 0 1 307 120 L305 126 L298 126 Z"
+                  fill="#1b4d8f"/>
+            <circle cx="301" cy="99" r="9" fill="#ffffff"/>
+
+            <path d="M266 136 Q283 130 300 140 Q317 130 334 136 L334 162 Q317 156 300 166 Q283 156 266 162 Z"
+                  fill="#ffffff" stroke="#0d2b52" stroke-width="3.5"/>
+            <path d="M272 142 Q285 137 298 145" fill="none" stroke="#c82333" stroke-width="2.5"/>
+            <path d="M328 142 Q315 137 302 145" fill="none" stroke="#e0b428" stroke-width="2.5"/>
+            <line x1="300" y1="140" x2="300" y2="166" stroke="#0d2b52" stroke-width="3"/>
+
+            <text x="300" y="252" text-anchor="middle" fill="#0d2b52"
+                  font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" letter-spacing="1.5">
+                OPOL COMMUNITY COLLEGE
+            </text>
+
+            <text x="300" y="286" text-anchor="middle" fill="#1b4d8f"
+                  font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="21" letter-spacing="0.6">
+                Empowering Minds, Transforming Future
+            </text>
+        </svg>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="top">
+        <div class="container header-flex">
+            <a href="#top" class="brand">
+                <span class="brand-badge">OCC</span>
+                <div>
+                    <strong>Opol Community College</strong>
+                    <small>Empowering Minds, Transforming Future</small>
+                </div>
+            </a>
+
+            <nav class="nav" id="nav">
+                <a href="#home">Home</a>
+                <a href="#about">About OCC</a>
+                <a href="#programs">Programs</a>
+                <a href="#enroll">Enroll Now</a>
+                <a href="#modules">System</a>
+                <a href="#contact">Contact</a>
+                <button type="button" class="btn btn-gold" id="navLoginBtn">Portal Login</button>
+            </nav>
+
+            <button type="button" class="menu-btn" id="menuBtn" aria-label="Toggle Menu">&#9776;</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div>
+                    <p class="pill">Admission Is Now Open • Academic Year 2026 – 2027</p>
+                    <h1>Opol Community College Campus Information System</h1>
+                    <p class="hero-desc">
+                        Empowering Minds, Transforming Future. A centralized digital system for Opol Community College in Poblacion, Opol, Misamis Oriental—supporting four-year degree programs, online pre-enrollment, student records, and campus services.
+                    </p>
+                    <div class="actions">
+                        <a href="#enroll" class="btn btn-navy">Enroll Now (A.Y. 2026–2027)</a>
+                        <button type="button" class="btn btn-light" id="heroLoginBtn">Portal Login</button>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-header">Admission &amp; System Overview</div>
+                    <ul class="panel-list">
+                        <li><span>School</span><strong>Opol Community College</strong></li>
+                        <li><span>Location</span><strong>Poblacion, Opol, Misamis Oriental</strong></li>
+                        <li><span>Academic Year</span><strong>2026 – 2027</strong></li>
+                        <li><span>Programs</span><strong>Four-Year Degree Courses</strong></li>
+                        <li><span>Status</span><strong class="ok">Admission Open / Online</strong></li>
+                    </ul>
+                    <p class="panel-foot">
+                        Free Tuition • Vocational Courses Available • Scholarships &amp; Financial Assistance.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About OCC -->
+        <section class="sec" id="about">
+            <div class="container">
+                <div class="sec-head">
+                    <h2>Building Dreams Through Education</h2>
+                    <p>
+                        Opol Community College is dedicated to providing students with opportunities to learn, grow, and develop their knowledge and skills.
+                    </p>
+                </div>
+
+                <div class="cols-3">
+                    <div class="card">
+                        <h3>Vision</h3>
+                        <p>
+                            Opol Community College envisions to be an advanced institution through digital innovation, empowering leaders, and shaping entrepreneurs.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Mission</h3>
+                        <p>
+                            To provide quality education through innovative teaching, research, and community engagement while developing responsible, competent, and skilled individuals.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Core Values</h3>
+                        <ul class="list">
+                            <li><strong>Digital Innovation</strong> – Advancing teaching and learning through modern technology.</li>
+                            <li><strong>Academic Excellence</strong> – Engaging students in research-based instruction and competitiveness.</li>
+                            <li><strong>Leadership &amp; Enterprise</strong> – Supporting programs that build leadership and entrepreneurship skills.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card why-box">
+                    <h3>Why Choose OCC?</h3>
+                    <ul class="list two-cols">
+                        <li>Accredited programs that meet CHED standards</li>
+                        <li>Competent and dedicated faculty</li>
+                        <li>Supportive academic services for student success</li>
+                        <li>Committed to community development and innovation</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Programs -->
+        <section class="sec sec-alt" id="programs">
+            <div class="container">
+                <div class="sec-head">
+                    <h2>Courses Offered (A.Y. 2026 – 2027)</h2>
+                    <p>All programs offered are four-year degree courses designed to prepare students for career and community success.</p>
+                </div>
+
+                <div class="cols-3">
+                    <!-- BSIT -->
+                    <div class="card program-card">
+                        <div>
+                            <span class="tag">College of Information Technology</span>
+                            <h3>Bachelor of Science in Information Technology (BSIT)</h3>
+                            <p class="motto">"Build the Future with Technology."</p>
+                            <p>Develops strong technical skills in programming, networking, and modern digital technologies to become industry-ready.</p>
+
+                            <h4>Program Highlights</h4>
+                            <ul class="list small-list">
+                                <li>Programming &amp; Software Development</li>
+                                <li>Internet of Things (IoT) Applications</li>
+                                <li>Cloud Computing Technology</li>
+                                <li>Computer Assembly &amp; Troubleshooting</li>
+                                <li>Algorithms &amp; Data Structures</li>
+                                <li>Web &amp; Mobile Application Development</li>
+                                <li>Database Management Systems</li>
+                                <li>Networking &amp; Systems Administration</li>
+                            </ul>
+
+                            <h4>Career Opportunities</h4>
+                            <ul class="list small-list">
+                                <li><strong>Software / Application Developer:</strong> Designs and develops software and mobile applications for businesses and organizations.</li>
+                                <li><strong>Database Administrator:</strong> Organizes, manages, and secures data to ensure efficient data storage and access.</li>
+                                <li><strong>Network &amp; Systems Administrator:</strong> Manages and maintains computer networks and servers to ensure smooth operations.</li>
+                                <li><strong>IT Support Specialist:</strong> Provides technical support and troubleshooting for hardware, software, and network issues.</li>
+                            </ul>
+                        </div>
+                        <button type="button" class="btn btn-navy full enroll-select-btn" data-course="BSIT - Bachelor of Science in Information Technology">Enroll in BSIT</button>
+                    </div>
+
+                    <!-- Teacher Education -->
+                    <div class="card program-card">
+                        <div>
+                            <span class="tag">College of Teacher Education</span>
+                            <h3>BEEd &amp; BSEd Programs</h3>
+                            <p class="motto">"Teach with Purpose. Lead with Impact."</p>
+                            <p>Comprehensive preparation in pedagogy, learner development, and effective instructional practices aligned with current educational standards.</p>
+
+                            <h4>Programs Offered</h4>
+                            <ul class="list small-list">
+                                <li><strong>BEEd – Bachelor of Elementary Education:</strong> Prepares future teachers to educate young learners in elementary schools with strong foundations in child development and multi-subject teaching.</li>
+                                <li><strong>BSEd – Bachelor of Secondary Education (Major in English):</strong> Prepares future educators to teach English and related language disciplines in junior and senior high school through contemporary and research-based instructional approaches.</li>
+                            </ul>
+
+                            <h4>Career Opportunities</h4>
+                            <ul class="list small-list">
+                                <li><strong>Elementary School Teacher:</strong> Delivers instruction, assesses learner progress, and supports academic and personal development of elementary pupils.</li>
+                                <li><strong>Academic Tutor / Learning Facilitator:</strong> Provides focused academic support and applies teaching strategies to improve learner performance.</li>
+                                <li><strong>Secondary School Teacher (English):</strong> Teaches English language and literature while developing learners' communication and critical thinking skills.</li>
+                                <li><strong>Curriculum &amp; Materials Developer:</strong> Develops and improves curriculum guides and instructional materials to support effective teaching and learning.</li>
+                            </ul>
+                        </div>
+                        <button type="button" class="btn btn-navy full enroll-select-btn" data-course="BEEd - Bachelor of Elementary Education">Enroll in Education</button>
+                    </div>
+
+                    <!-- BSBA -->
+                    <div class="card program-card">
+                        <div>
+                            <span class="tag">College of Business Administration</span>
+                            <h3>Bachelor of Science in Business Administration (BSBA)</h3>
+                            <p class="motto">"Study Business Today, Lead Tomorrow."</p>
+                            <p>Prepares students for careers in business, management, and entrepreneurship through practical and industry-ready training.</p>
+
+                            <h4>Majors Offered</h4>
+                            <ul class="list small-list">
+                                <li><strong>Financial Management:</strong> Focuses on financial planning, investment decisions, budgeting, and managing company finances.</li>
+                                <li><strong>Marketing Management:</strong> Focuses on product promotion, market research, branding, and sales strategies to attract customers.</li>
+                            </ul>
+
+                            <h4>Career Opportunities</h4>
+                            <ul class="list small-list">
+                                <li><strong>Business Manager / Supervisor:</strong> Oversees daily business operations and supervises employees to meet company objectives.</li>
+                                <li><strong>Marketing Officer / Sales Manager:</strong> Plans and implements marketing and sales strategies to grow the business.</li>
+                                <li><strong>Entrepreneur / Business Owner:</strong> Establishes and manages a business to generate income and create opportunities.</li>
+                                <li><strong>Financial Analyst / Bank Personnel:</strong> Handles financial analysis, budgeting, and banking services for clients or companies.</li>
+                            </ul>
+                        </div>
+                        <button type="button" class="btn btn-navy full enroll-select-btn" data-course="BSBA - Major in Marketing Management">Enroll in BSBA</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Online Pre-Enrollment Form -->
+        <section class="sec" id="enroll">
+            <div class="container">
+                <div class="sec-head">
+                    <h2>Online Student Pre-Enrollment</h2>
+                    <p>Academic Year 2026 – 2027 • Fill out the admission form below to reserve your slot at Opol Community College.</p>
+                </div>
+
+                <form class="card enroll-form" id="enrollForm">
+                    <div class="form-grid">
+                        <div class="form-row">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" placeholder="e.g. Dela Cruz" required>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" placeholder="e.g. Juan" required>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="middleName">Middle Name</label>
+                            <input type="text" id="middleName" placeholder="e.g. Santos">
+                        </div>
+
+                        <div class="form-row">
+                            <label for="birthDate">Date of Birth *</label>
+                            <input type="date" id="birthDate" required>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="gender">Sex *</label>
+                            <select id="gender" required>
+                                <option value="">-- Select --</option>
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="studentType">Student Classification *</label>
+                            <select id="studentType" required>
+                                <option value="Incoming Freshman">Incoming Freshman (SHS Graduate)</option>
+                                <option value="Transferee">Transferee</option>
+                                <option value="Returning Student">Returning / Continuing Student</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="courseSelect">Preferred Degree Program *</label>
+                            <select id="courseSelect" required>
+                                <option value="">-- Select Program --</option>
+                                <option value="BSIT - Bachelor of Science in Information Technology">BSIT - Bachelor of Science in Information Technology</option>
+                                <option value="BEEd - Bachelor of Elementary Education">BEEd - Bachelor of Elementary Education</option>
+                                <option value="BSEd - Bachelor of Secondary Education (Major in English)">BSEd - Bachelor of Secondary Education (Major in English)</option>
+                                <option value="BSBA - Major in Marketing Management">BSBA - Major in Marketing Management</option>
+                                <option value="BSBA - Major in Financial Management">BSBA - Major in Financial Management</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="yearLevel">Year Level *</label>
+                            <select id="yearLevel" required>
+                                <option value="1st Year">1st Year</option>
+                                <option value="2nd Year">2nd Year</option>
+                                <option value="3rd Year">3rd Year</option>
+                                <option value="4th Year">4th Year</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="contactNum">Mobile Number *</label>
+                            <input type="tel" id="contactNum" placeholder="e.g. 09123456789" required>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="enrollEmail">Email Address *</label>
+                            <input type="email" id="enrollEmail" placeholder="e.g. student@email.com" required>
+                        </div>
+
+                        <div class="form-row span-2">
+                            <label for="homeAddress">Complete Home Address *</label>
+                            <input type="text" id="homeAddress" placeholder="Barangay, Municipality / City, Province" required>
+                        </div>
+
+                        <div class="form-row span-2">
+                            <label for="lastSchool">Last School Attended *</label>
+                            <input type="text" id="lastSchool" placeholder="Name of Senior High School or Previous College" required>
+                        </div>
+                    </div>
+
+                    <div class="check-row">
+                        <input type="checkbox" id="confirmCheck" required>
+                        <label for="confirmCheck">I certify that the information provided above is true and accurate for A.Y. 2026–2027 admission.</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-gold full">Submit Pre-Enrollment Application</button>
+
+                    <div class="receipt-box" id="enrollReceipt" style="display: none;"></div>
+                </form>
+            </div>
+        </section>
+
+        <!-- System Modules -->
+        <section class="sec sec-alt" id="modules">
+            <div class="container">
+                <div class="sec-head">
+                    <h2>System Modules</h2>
+                    <p>Main features of the Opol Community College information system.</p>
+                </div>
+
+                <div class="cols-4">
+                    <div class="card">
+                        <span class="num">01</span>
+                        <h4>Student Profiling</h4>
+                        <p>Stores student records, enrollment details, and academic status.</p>
+                    </div>
+
+                    <div class="card">
+                        <span class="num">02</span>
+                        <h4>Subject &amp; Schedule</h4>
+                        <p>Manages course subjects, class schedules, and sections.</p>
+                    </div>
+
+                    <div class="card">
+                        <span class="num">03</span>
+                        <h4>Grade Viewing</h4>
+                        <p>Handles grade encoding and viewing for students and faculty.</p>
+                    </div>
+
+                    <div class="card">
+                        <span class="num">04</span>
+                        <h4>Registrar Reports</h4>
+                        <p>Generates enrollment summaries and records for campus staff.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="sec" id="contact">
+            <div class="container contact-grid">
+                <div>
+                    <h2>Get in Touch</h2>
+                    <p class="sub">Apply today and start your future at Opol Community College.</p>
+
+                    <div class="contact-box">
+                        <p><strong>Address:</strong> Poblacion, Opol, Misamis Oriental</p>
+                        <p><strong>Email:</strong> opolcommunitycollege@occ.edu.ph</p>
+                        <p><strong>Phone:</strong> +63 915 277 5842</p>
+                        <p><strong>Website:</strong> www.occ.edu.ph</p>
+                        <p><strong>Office Hours:</strong> Monday – Friday, 8:00 AM – 5:00 PM</p>
+                    </div>
+                </div>
+
+                <form class="card" id="contactForm">
+                    <h3>Send a Message</h3>
+                    <div class="form-row">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="dept">Department / Concern</label>
+                        <select id="dept">
+                            <option value="Admissions (A.Y. 2026-2027)">Admissions (A.Y. 2026 – 2027)</option>
+                            <option value="College of Information Technology (BSIT)">College of Information Technology (BSIT)</option>
+                            <option value="College of Teacher Education (BEEd / BSEd)">College of Teacher Education (BEEd / BSEd)</option>
+                            <option value="College of Business Administration (BSBA)">College of Business Administration (BSBA)</option>
+                            <option value="System Support">System Support</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="3" placeholder="Write your message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-navy full">Send Inquiry</button>
+                    <p class="msg" id="contactMsg"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-flex">
+            <div>
+                <strong>Opol Community College</strong>
+                <p>Empowering Minds, Transforming Future • Poblacion, Opol, Misamis Oriental</p>
+            </div>
+            <p>&copy; 2026 Opol Community College Information System.</p>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-box">
+            <button type="button" class="close-btn" id="closeModalBtn" aria-label="Close">&times;</button>
+            <div class="modal-head">
+                <span class="brand-badge center-badge">OCC</span>
+                <h3>OCC Portal Login</h3>
+                <p>Sign in with your account credentials</p>
+            </div>
+            <form id="loginForm">
+                <div class="form-row">
+                    <label for="role">Role</label>
+                    <select id="role">
+                        <option value="Student">Student</option>
+                        <option value="Faculty">Faculty</option>
+                        <option value="Administrator">Administrator</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <label for="userid">ID Number</label>
+                    <input type="text" id="userid" placeholder="Enter ID number" required>
+                </div>
+                <div class="form-row">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter password" required>
+                </div>
+                <button type="submit" class="btn btn-navy full">Login</button>
+                <p class="msg" id="loginMsg"></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
